@@ -39,3 +39,15 @@ signals. Bias-controlled, fee-aware evaluation (see the predictor repo) found
 the per-\$1 net-of-fee edge is statistically zero: the calibrated probabilities
 are honest, but the Polymarket crypto taker fee (≈0.07·p·(1−p) per share)
 exceeds the signal. Predictivity ≠ tradeable edge.
+
+---
+
+## Support
+
+If this work helped you, you can support me:
+
+- **USDT** (ERC-20): `0xfba2de3360ae0d98ec44216191d143bc28676af5`
+- **USDC** (ERC-20): `0xfba2de3360ae0d98ec44216191d143bc28676af5`
+- **BTC**: `14EVe4ejvXrSS6s34AUBP9TMoSsuzShJ8o`
+
+Have a vibe-coding project you'd like to collaborate on? Get in touch: **rawanaholdingslk@gmail.com**
